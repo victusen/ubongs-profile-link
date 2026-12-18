@@ -1,0 +1,97 @@
+<html>
+    <head>
+        <title>AfricInnovate</title>
+        <link rel="icon" href="images/logo.png">
+        <style>
+
+            body { 
+                display: flex; 
+                align-items: center; 
+                justify-content: center; 
+                background-color: black; 
+                margin: 0; 
+            } 
+            h1, p { 
+                color: white; 
+            }
+            h1, h3, p {
+                margin: 0;
+            }
+            h3 {
+                color: rgb(18, 210, 18);
+            }
+            h1 {
+                margin-bottom: 6px;
+            }
+            p {
+                margin-top: 18px;
+            }
+            .card {
+                background-color: #333;
+                height: 650px;
+                width: 380px;
+                padding: 40px 20px;
+                border-radius: 8px;
+                box-sizing: border-box;
+                border: 1px solid red;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            img {
+                width: 140px;
+                border-radius: 200px;
+            }
+            .btns-container {
+                /* background-color: red; */
+                height: 100%;
+                width: 100%;
+                box-sizing: border-box;
+                padding-top: 40px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 14px;
+            }
+            a {
+                box-sizing: border-box;
+                text-decoration: none;
+                color: white;
+                font-weight: bold;
+                width: 100%;
+                padding: 12px;
+                background-color: rgb(90, 89, 89);
+                text-align: center;
+                border-radius: 6px;
+
+            }
+            @media screen and (max-width: 628px) {
+                .card {
+                    border: none;
+                    width: 100%;
+                    height: 100%;
+                    padding: 40px;
+                }
+                .btns-container {
+                    gap: 20px;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="card">
+            <img src="images/pfp.png">
+            <h1>Jessica Randall</h1>
+            <h3>Eket, Akwa ibom state</h3>
+            <p>Frontend developer and avid reader.</p>
+            <div class="btns-container">
+                <a href="https://www.github.com">Github</a>
+                <a href="https://www.frontendmentor.io">Frontend Mentor</a>
+                <a href="https://www.linkedin.com">LinkedIn</a>
+                <a href="https://www.x.com">Twitter</a>
+                <a href="https://www.instagram.com">Instagram</a>
+            </div>
+            <p style="font-size: 10px; ">Thanks for looking, if you have an offer, kindly send a message.</p>
+        </div>
+    </body>
+</html>
